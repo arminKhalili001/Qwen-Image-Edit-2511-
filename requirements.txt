@@ -1,0 +1,17 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.9.1
+torchvision==0.24.1
+diffusers==0.36.0
+transformers==4.57.1
+accelerate==1.11.0
+safetensors==0.6.2
+sentencepiece==0.2.1
+protobuf==6.33.1
+fastapi==0.121.3
+uvicorn[standard]==0.38.0
+python-multipart==0.0.20
+pillow==12.0.0
+pydantic-settings==2.11.0
+requests==2.32.5
+nvidia-ml-py==13.580.82
+runpod==1.10.1
